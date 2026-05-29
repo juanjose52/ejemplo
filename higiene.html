@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Pets</title>
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- Librería de iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+
+
+
+
+<body>
+
+   <!-- HEADER -->
+  <header>
+  <a href="index.html" class="logo">
+    <img src="img/Logo.png">
+    <h2>HAPPY PETS</h2>
+  </a>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="perros.html">Perros</a></li>
+      <li><a href="gatos.html">Gatos</a></li>
+      
+  
+
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+<div class="iconos">
+    <!-- BARRA DE BÚSQUEDA MODERNA ÚNICA -->
+    <div class="search-container-modern">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <input type="text" id="searchInput" placeholder="Buscar en Happy Pets..." class="search-input-modern">
+      <ul id="searchResults" class="resultados-flotantes"></ul>
+    </div>
+
+    <!-- ICONOS DE USUARIO Y CARRITO -->
+    <a href="user.html" class="icon-user">👤</a>
+    <a href="carrito.html" class="icon-carrito">
+      🛒 <span id="contador-carrito">0</span>
+    </a>
+  </div>
+</header>
+
+
+
+<main class="contenedor-perros">
+    <!-- 1. TÍTULO ARRIBA DE TODO -->
+    <h1 class="titulo-pagina">Higiene / Salud</h1>
+
+    <div class="layout-principal">
+      
+      <!-- 2. SIDEBAR DE FILTROS A LA IZQUIERDA -->
+      <aside class="sidebar-filtros">
+  <h3>Filtrar por</h3>
+  
+  <div class="grupo-filtro">
+    <h4>Perros</h4>
+    <label><input type="checkbox" class="filtro-check">Antipulgas</label>
+    <label><input type="checkbox" class="filtro-check">Baño y Aseo</label>
+    <label><input type="checkbox" class="filtro-check">Belleza</label>
+   
+
+</div>
+
+  <div class="grupo-filtro">
+    <h4>Gatos</h4>
+    <label><input type="checkbox" class="filtro-check">Antipulgas</label>
+    <label><input type="checkbox" class="filtro-check">Baño y Aseo</label>
+    <label><input type="checkbox" class="filtro-check">Belleza</label>
+</div> 
+
+  <div class="grupo-filtro">
+    <h4>Precio</h4>
+    <label><input type="radio" name="precio"> $0 - $30.000</label>
+    <label><input type="radio" name="precio"> $30.000 - $80.000</label>
+     <label><input type="radio" name="precio"> Mas de $80.000</label>
+  </div>
+
+<div class="grupo-filtro">
+  <h4>Marcas</h4>
+  <label><input type="checkbox" class="filtro-check"> Petys </label>
+  <label><input type="checkbox" class="filtro-check"> Nature's Miracles</label>
+  <label><input type="checkbox" class="filtro-check"> Ferplast</label>
+  <label><input type="checkbox" class="filtro-check"> Furminator</label>
+  <label><input type="checkbox" class="filtro-check"> Dentalife</label>
+</div>
+
+<div class="grupo-filtro">
+    <button id="btn-reiniciar" class="btn-reiniciar">
+      <i class="fa-solid fa-rotate-right"></i> Reiniciar Filtros
+    </button>
+  </div>
+
+</aside>
+
+
+     
+  <section class="grid-productos">
+        
+        <div class="card">
+          <img src="img/paños_humedos_petys.jpg" alt="Aseo">
+          <h3>Paños Humedos Petys Limpieza Esencial </h3>
+          <p class="precio">$7.500</p>
+          <button class="btn agregar-carrito" data-nombre="Petys Paños Humedos Limpieza Esencial " data-precio="7500">
+            Añadir al carrito
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="img/naturesmiracle-elimina_olores_perro.jpg" alt="Aseo Perro">
+          <h3>Nature's Miracles Eliminador de Manchas y Olores para perros 32 oz</h3>
+          <p class="precio">$37.900</p>
+          <button class="btn agregar-carrito" data-nombre="Nature Miracle Eliminador de Manchas y Olores para perros 32 oz" data-precio="37900">
+            Añadir al carrito
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="img/baño_en_seco_gatos.jpg" alt="Aseo Gato">
+          <h3>CanAmor Talco Desodorante Baño en seco Gatos 100 g</h3>
+          <p class="precio">$19.000</p>
+          <button class="btn agregar-carrito" data-nombre="Talco Desodorante Baño en seco Gatos 100 g" data-precio="19000">
+            Añadir al carrito
+          </button>
+
+        </div> <div class="card">
+          <img src="img/shampoo_perro.jpg" alt="Shampoo Insecticida">
+          <h3>CanAmor Shampoo Insecticida x 230 ML</h3>
+          <p class="precio">$22.000</p>
+          <button class="btn agregar-carrito" data-nombre="Canamor Shampoo Insecticida x 230 ML" data-precio="22000">
+            Añadir al carrito
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="img/cepillo_doble_funcion_perro.jpg" alt="Cepillo Perro">
+          <h3>Ferplast Cepillo Doble Combinado Premium Gro</h3>
+          <p class="precio">$57.000</p>
+          <button class="btn agregar-carrito" data-nombre="Ferplast Cepillo Doble Combinado Premium Gro" data-precio="57000">
+            Añadir al carrito
+          </button>
+        </div>
+
+      <div class="card">
+          <img src="img/petys_shampooperros.jpg" alt="Shampoo Perro">
+          <h3>Petys Shampoo para perros con repelente pulgas 235 ml</h3>
+          <p class="precio">$28.000</p>
+          <button class="btn agregar-carrito" data-nombre="Petys Shampoo para perros con repelente pulgas 235 ml" data-precio="28000">
+            Añadir al carrito
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="img/cepillo_gato.jpg" alt="Cepillo Gato">
+          <h3>Furminator deslanador gato pelo largo</h3>
+          <p class="precio">$69.500</p>
+          <button class="btn agregar-carrito" data-nombre="Furminator deslanador gato pelo largo" data-precio="69500">
+            Añadir al carrito
+          </button>
+        </div>
+
+    
+
+
+
+      <div class="card">
+          <img src="img/canamor_shampoo_gato.jpg" alt="Cuidado Dental Perro">
+          <h3>Shampoo CanAmor Arból de té para gatos por 230 ml</h3>
+          <p class="precio">$23.700</p>
+          <button class="btn agregar-carrito" data-nombre="Shampoo CanAmor Arból de te para gatos por 230 ml" data-precio="23700">
+            Añadir al carrito
+          </button>
+        </div>
+
+
+
+
+  <div class="card">
+          <img src="img/dentalife_gatos.jpg" alt="Vet diet Gatos">
+          <h3>Purina Dentalife Gato Chicken Maxipack (5 x 140 g)</h3>
+          <p class="precio">$121.400</p>
+          <button class="btn agregar-carrito" data-nombre="Purina Dentalife Cat Chicken Maxipack (5 x 140 g)" data-precio="121400">
+            Añadir al carrito
+          </button>
+        </div>
+
+  <div class="card">
+          <img src="img/naturesmiracle-elimina_olores_gato.jpg" alt="Aseo Gato">
+          <h3>Nature Miracle Eliminador de Manchas y Olores para gatos 32 oz</h3>
+          <p class="precio">$50.000</p>
+          <button class="btn agregar-carrito" data-nombre="Nature Miracle Eliminador de Manchas y Olores para gatos 32 oz" data-precio="50000">
+            Añadir al carrito
+          </button>
+        </div>
+
+
+
+
+
+      </section> 
+
+
+</div>
+</main>
+
+
+  <script src="js/app.js"></script>
+
+<div id="notificacion-carrito" class="notificacion"></div>  
+
+ <script src="JS/app.js"></script>
+<div id="notificacion-carrito" class="notificacion"></div>
+</body>

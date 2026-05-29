@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Pets</title>
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- Librería de iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+
+
+
+
+<body>
+
+   <!-- HEADER -->
+  <header>
+  <a href="index.html" class="logo">
+    <img src="img/Logo.png">
+    <h2>HAPPY PETS</h2>
+  </a>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="perros.html">Perros</a></li>
+      <li><a href="gatos.html">Gatos</a></li>
+      
+  
+
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+<div class="iconos">
+    <!-- BARRA DE BÚSQUEDA MODERNA ÚNICA -->
+    <div class="search-container-modern">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <input type="text" id="searchInput" placeholder="Buscar en Happy Pets..." class="search-input-modern">
+      <ul id="searchResults" class="resultados-flotantes"></ul>
+    </div>
+
+    <!-- ICONOS DE USUARIO Y CARRITO -->
+    <a href="user.html" class="icon-user">👤</a>
+    <a href="carrito.html" class="icon-carrito">
+      🛒 <span id="contador-carrito">0</span>
+    </a>
+  </div>
+</header>
+
+
+
+<main class="contenedor-perros">
+    <!-- 1. TÍTULO ARRIBA DE TODO -->
+    <h1 class="titulo-pagina">Medicamentos</h1>
+
+    <div class="layout-principal">
+      
+      <!-- 2. SIDEBAR DE FILTROS A LA IZQUIERDA -->
+      <aside class="sidebar-filtros">
+  <h3>Filtrar por</h3>
+  
+  <div class="grupo-filtro">
+    <h4>Perros</h4>
+    <label><input type="checkbox" class="filtro-check">Antiparasitario</label>
+    <label><input type="checkbox" class="filtro-check">Antipulgas</label>
+    <label><input type="checkbox" class="filtro-check">Antiinflamatorio</label>
+    <label><input type="checkbox" class="filtro-check"></label>
+
+</div>
+
+  <div class="grupo-filtro">
+    <h4>Gatos</h4>
+    <label><input type="checkbox" class="filtro-check">Antiparasitario</label>
+    <label><input type="checkbox" class="filtro-check">Antipulgas</label>
+     <label><input type="checkbox" class="filtro-check">Antiinflamatorio</label>
+    <label><input type="checkbox" class="filtro-check"></label>
+</div> 
+
+  <div class="grupo-filtro">
+    <h4>Precio</h4>
+    <label><input type="radio" name="precio"> $0 - $30.000</label>
+    <label><input type="radio" name="precio"> $30.000 - $80.000</label>
+     <label><input type="radio" name="precio"> Mas de $80.000</label>
+  </div>
+
+<div class="grupo-filtro">
+  <h4>Marcas</h4>
+  <label><input type="checkbox" class="filtro-check"> Galgocal </label>
+  <label><input type="checkbox" class="filtro-check"> NexGard</label>
+  <label><input type="checkbox" class="filtro-check"> Broadline</label>
+  <label><input type="checkbox" class="filtro-check"> Advocate</label>
+ <label><input type="checkbox" class="filtro-check"> Meloxipet</label>
+</div>
+
+<div class="grupo-filtro">
+    <button id="btn-reiniciar" class="btn-reiniciar">
+      <i class="fa-solid fa-rotate-right"></i> Reiniciar Filtros
+    </button>
+  </div>
+
+</aside>
+
+
+
+
+
+
+
+
+  <div class="card">
+          <img src="img/nexgard_antipulgas_perros medianos.jpg" alt="Antipulgas Perro">
+          <h3>NexGard Antipulgas para Perros de 4.1 a 10 Kg </h3>
+          <p class="precio">$37.600</p>
+          <button class="btn agregar-carrito" data-nombre="Tabletas NexGard - Antipulgas para Perros de 4.1 a 10 Kg" data-precio="37600">
+            Añadir al carrito
+          </button>
+        </div>
+
+
+      <div class="card">
+          <img src="img/nexgard_antipulgas_perros grandes.jpg" alt="Antipulgas Perro">
+          <h3>NexGard Antipulgas para Perros de 25.1 a 50 Kg</h3>
+          <p class="precio">$57.900</p>
+          <button class="btn agregar-carrito" data-nombre="NexGard Antipulgas para Perros de 25.1 a 50 Kg" data-precio="57900">
+            Añadir al carrito
+          </button>
+        </div>
+
+   
+
+         <div class="card">
+          <img src="img/galgocal 200 (2.5 - 10kg).jpg" alt="Aseo Gato">
+          <h3>Galgocal 200 gr x 2 tabletas (2.5 - 10 kg) Antiparasitario Interno</h3>
+          <p class="precio">$5.700</p>
+          <button class="btn agregar-carrito" data-nombre="Galgocal Antiparasitario Interno" data-precio="4400">
+            Añadir al carrito
+          </button>
+        </div>
+
+
+ <div class="card">
+          <img src="img/galgocal 600 (10 - 20kg).jpg" alt="Aseo Gato">
+          <h3>Galgocal 600 gr x 2 tabletas (10 - 20 kg) Antiparasitario Interno</h3>
+          <p class="precio">$14.600</p>
+          <button class="btn agregar-carrito" data-nombre="Galgocal Antiparasitario Interno" data-precio="14600">
+            Añadir al carrito
+          </button>
+        </div>
+
+
+                <div class="card">
+          <img src="img/antiparasitario_gato.jpg" alt="Antiparasitario Gatos">
+          <h3>Antiparasitario Broadline gatos 0.9 ml (2.5 a 7 Kg)</h3>
+          <p class="precio">$48.000</p>
+          <button class="btn agregar-carrito" data-nombre="Antiparasitario Broadline gatos 0.9 ml (2.5 a 7 Kg)" data-precio="48000">
+            Añadir al carrito
+          </button>
+        </div>
+
+
+         <div class="card">
+          <img src="img/nexgard_gatos.jpg" alt="Antipulgas Gatos">
+          <h3>Antipulgas nexgard combo para gatos de 2.5 a 7.5 kg una sola dósis</h3>
+          <p class="precio">$51.700</p>
+          <button class="btn agregar-carrito" data-nombre="Antipulgas nexgard gatos de 2.5 a 7.5 kg una sola dósis" data-precio="51700">
+            Añadir al carrito
+          </button>
+        </div>
+        
+
+
+<div class="card">
+          <img src="img/advocate_gatos.jpg" alt="Antiparasitario Gatos">
+          <h3>Advocate Antiparasitario para gatos (hasta 4 Kg)</h3>
+          <p class="precio">$57.500</p>
+          <button class="btn agregar-carrito" data-nombre="Advocate Antiparasitario para gatos (hasta 4 Kg)" data-precio="57500">
+            Añadir al carrito
+          </button>
+        </div>
+        
+<div class="card">
+          <img src="img/meloxicam.jpg" alt="Antiinflamatorio">
+          <h3>  Meloxipet Antiinflamatorio Gotas x 10 Ml</h3>
+          <p class="precio">$16.300</p>
+          <button class="btn agregar-carrito" data-nombre="  Meloxipet Antiinflamatorio Gotas x 10 Ml" data-precio="16300">
+            Añadir al carrito
+          </button>
+        </div>
+        
+      

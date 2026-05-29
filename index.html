@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Pets</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="index.html" class="logo">
+      <img src="img/Logo.png">
+      <h2>HAPPY PETS</h2>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="perros.html">Perros</a></li>
+        <li><a href="gatos.html">Gatos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="iconos">
+      <div class="search-container-modern">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" id="searchInput" placeholder="Buscar en Happy Pets..." class="search-input-modern">
+        <ul id="searchResults" class="resultados-flotantes"></ul>
+      </div>
+      <a href="user.html" class="icon-user">👤</a>
+      <a href="carrito.html" class="icon-carrito">
+        🛒 <span id="contador-carrito">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- BENEFICIOS -->
+  <div class="beneficios">
+    <div>
+      <i class="fa-solid fa-box"></i>
+      <h3>Seguimiento de pedidos</h3>
+    </div>
+    <div>
+      <i class="fa-solid fa-face-smile"></i>
+      <h3>Servicio amable</h3>
+    </div>
+    <div>
+      <i class="fa-solid fa-lock"></i>
+      <h3>Compra segura</h3>
+    </div>
+  </div>
+
+  <!-- BANNER -->
+  <section class="banner">
+    <div class="banner-inner">
+      <div class="banner-texto">
+        <h1>Todo lo que tu mascota necesita, en un solo lugar.</h1>
+        <p>Descubre Happy Pets</p>
+      </div>
+      <div class="banner-imagen">
+        <img src="img/banner.jpg" alt="Mascotas Happy Pets">
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORÍAS -->
+  <section class="categorias-home">
+    <h2>Explora por categoría</h2>
+    <div class="contenedor-categorias">
+
+      <a href="perros.html" class="categoria-burbuja">
+        <div class="img-container">
+          <img src="img/perro_icon.jpg" alt="Perros">
+        </div>
+        <p>Perros</p>
+      </a>
+
+      <a href="gatos.html" class="categoria-burbuja">
+        <div class="img-container">
+          <img src="img/gatos.jpg" alt="Gatos">
+        </div>
+        <p>Gatos</p>
+      </a>
+
+      <a href="snacks.html" class="categoria-burbuja">
+        <div class="img-container">
+          <img src="img/snacks.jpg" alt="Snacks">
+        </div>
+        <p>Snacks</p>
+      </a>
+
+      <a href="higiene.html" class="categoria-burbuja">
+        <div class="img-container">
+          <img src="img/higiene.jpg" alt="Higiene">
+        </div>
+        <p>Higiene</p>
+      </a>
+
+      <a href="medicamentos.html" class="categoria-burbuja">
+        <div class="img-container">
+          <img src="img/medicamentos.jpg" alt="Medicamentos">
+        </div>
+        <p>Medicamentos</p>
+      </a>
+
+      <a href="juguetes.html" class="categoria-burbuja">
+        <div class="img-container">
+          <img src="img/juguetes.jpg" alt="Juguetes">
+        </div>
+        <p>Juguetes</p>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- PRODUCTOS DESTACADOS -->
+  <section class="productos-destacados">
+    <h2>Productos destacados</h2>
+    <div class="grid-productos">
+
+      <div class="card">
+        <img src="img/cama_perro.jpg" alt="Cama">
+        <h3>Cama Lavable para Perro</h3>
+        <p class="precio">$80.000</p>
+        <button class="btn agregar-carrito" data-nombre="Cama Lavable para Perro" data-precio="80000">Añadir al carrito</button>
+      </div>
+
+      <div class="card">
+        <img src="img/cepillo_gato.jpg" alt="Cepillo Gato">
+        <h3>Cepillo con botón de liberación para gato</h3>
+        <p class="precio">$50.000</p>
+        <button class="btn agregar-carrito" data-nombre="Cepillo con botón de liberación para gato" data-precio="50000">Añadir al carrito</button>
+      </div>
+
+      <div class="card">
+        <img src="img/dog_chow_cachorro_mediano.jpg" alt="Dog Chow">
+        <h3>Dog Chow Cachorro Mediano y Grande 17 Kgs</h3>
+        <p class="precio">$170.000</p>
+        <button class="btn agregar-carrito" data-nombre="Dog Chow Cachorro Mediano y Grande 17 Kgs" data-precio="170000">Añadir al carrito</button>
+      </div>
+
+      <div class="card">
+        <img src="img/antiparasitario_gato.jpg" alt="Antiparasitario gatos">
+        <h3>Antiparasitario Broadline gatos 0.9 ml (2.5 a 7 Kg)</h3>
+        <p class="precio">$48.000</p>
+        <button class="btn agregar-carrito" data-nombre="Antiparasitario Broadline para gatos 2.5-7kg" data-precio="48000">Añadir al carrito</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MARCAS -->
+  <section class="marcas">
+    <h2>Nuestras marcas</h2>
+    <div class="grid-marcas">
+      <img src="img/Pedigree.jpg" alt="Pedigree">
+      <img src="img/Whiskas.jpg" alt="Whiskas">
+      <img src="img/Taste of the Wild.jpg" alt="Taste of the Wild">
+      <img src="img/Hill's.jpg" alt="Hill's">
+      <img src="img/Dog Chow.jpg" alt="Dog Chow">
+      <img src="img/nutrecat_logo.jpg" alt="Nutre Cat">
+      <img src="img/Fancy Feast.jpg" alt="Fancy Feast">
+      <img src="img/Royal Canin.jpg" alt="Royal Canin">
+      <img src="img/Chunky.jpg" alt="Chunky">
+      <img src="img/agilitygold_logo.jpg" alt="Agility Gold">
+      <img src="img/purina_logo.jpg" alt="Purina">
+      <img src="img/siete_vidas_logo.jpg" alt="Sie7e Vidas">
+      <img src="img/zeedog_logo.jpg" alt="Zeedog">
+      <img src="img/kong_logo.jpg" alt="Kong">
+      <img src="img/inaba_logo.jpg" alt="Inaba">
+      <img src="img/nupec_logo.jpg" alt="Nupec">
+      <img src="img/dentalife_logo.jpg" alt="Dentalife">
+      <img src="img/petys_logo.jpg" alt="Petys">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-contenedor">
+
+      <!-- Columna 1: Encuéntranos -->
+      <div class="footer-col">
+        <h4>Encuéntranos en:</h4>
+        <p>Carrera 123 #45-67, Medellín, Colombia</p>
+        <p>
+          Email:
+          <a href="#" id="emailCopiar" data-email="contacto@happypets.com" title="Haz clic para copiar el email">
+            contacto@happypets.com
+          </a>
+          <span style="font-size:12px; color:#aaa;"> (clic para copiar)</span>
+        </p>
+        <p><i class="fa-solid fa-headset"></i> Atención al cliente <br><strong>(601) 555-0123</strong></p>
+      </div>
+
+      <!-- Columna 2: Enlaces rápidos -->
+      <div class="footer-col">
+        <h4>Enlaces rápidos</h4>
+        <ul>
+          <li><a href="politica-reembolso.html">Política de reembolso</a></li>
+          <li><a href="politica-envio.html">Política de envío</a></li>
+          <li><a href="terminos.html">Términos de servicio</a></li>
+          <li><a href="privacidad.html">Política de privacidad</a></li>
+          <li><a href="nosotros.html">Acerca de nosotros</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 3: Redes sociales -->
+      <div class="footer-col">
+        <h4>Nuestras redes sociales</h4>
+        <div class="redes">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://www.tiktok.com/" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>Happy Pets © 2026. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="JS/app.js"></script>
+  <div id="notificacion-carrito" class="notificacion"></div>
+</body>
+</html>

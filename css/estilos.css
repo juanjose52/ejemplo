@@ -1,0 +1,2015 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.productos h1,
+.productos h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin: 40px 0 30px;
+  color: #222;
+}
+
+
+.btn {
+  background-color: #f4c430;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #000;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #e0b820;
+  transform: scale(1.05);
+}
+
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 0 40px 60px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+
+
+
+
+
+
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1abc9c;
+  padding: 10px 40px;
+  color: rgb(255, 255, 255);
+  
+}
+
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: rgb(255, 249, 249);
+  font-weight: bold;
+}
+
+.iconos span {
+  margin-left: 10px;
+  font-size: 20px;
+  cursor: pointer;
+
+}
+
+
+/* ====== DROPDOWN ====== */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: #ffffff; /* Fondo del submenú */
+  min-width: 180px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.dropdown-content a {
+  color: #000;
+  padding: 10px 15px;
+  display: block;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background: #1abc9c;  /* Efecto hover */
+  color: #000000;
+}
+
+/* Mostrar el submenú al pasar el mouse */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+
+
+
+/* ===== BENEFICIOS ===== */
+.beneficios {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #fff;
+  padding: 16px 0;
+  margin-top: 8px;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 7px 9px rgba(0,0,0,0.1);
+}
+
+.beneficios div {
+  display: flex;              /* icono + texto en línea */
+  align-items: center;        /* centra verticalmente */
+  gap: 10px;                  /* espacio entre icono y texto */
+  text-align: left;           /* texto alineado a la izquierda */
+  max-width: none; 
+}
+
+.beneficios i {
+  font-size: 1.3rem;
+  color: #ffa52e;
+  margin-bottom: 7px;
+}
+
+.beneficios h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ===== BANNER ===== */
+
+.banner {
+  background-color: #e8a957; /* o el color que tenías */
+  padding: 60px 0;
+}
+
+.banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  gap: 30px;
+}
+
+.banner-texto {
+  flex: 1;
+  max-width: 50%;
+  padding-right: 20px;
+}
+
+.banner-texto h1 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.banner-texto p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.banner-texto .btn {
+  display: inline-block;
+  background: #fad158;
+  color: black;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.banner-imagen {
+  flex: 1;
+  text-align: center;
+}
+
+.banner-imagen img {
+  max-width: 110%;
+  height: auto;
+  max-width: 1000px; /* la haces más grande, pero nunca sobrepasa el contenedor */
+  width: 900px;      /* ocupa el espacio disponible */
+  height: auto;
+}
+
+/* ===== CATEGORÍAS ===== */
+.categorias {
+  padding: 120px;
+  text-align: center;
+}
+
+.categorias h2 {
+  font-size: 1.6rem;
+  margin-bottom: 90px;
+}
+
+.grid-categorias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.categoria-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.categoria-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.categoria-card img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+
+/* ===== PRODUCTOS DESTACADOS ===== */
+.productos-destacados {
+  padding: 60px 40px;
+  text-align: center;
+  background: #eaf5f3;
+}
+
+.productos-destacados h2 {
+  font-size: 1.6rem;
+  margin-bottom: 40px;
+}
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.card .btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #ffb300;
+  color: #000;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.card .btn:hover {
+  background: #e0a000;
+}
+
+/* ===== MARCAS ===== */
+.marcas {
+  padding: 60px 40px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.marcas h2 {
+  font-size: 1.6rem;
+  margin-bottom: 40px;
+}
+
+.grid-marcas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.grid-marcas img {
+  height: 60px;
+  filter: grayscale(100%);
+  transition: filter 0.3s;
+}
+
+.grid-marcas img:hover {
+  filter: grayscale(0%);
+}
+
+
+/* <--- PERROS */
+.productos {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.productos h2 {
+  font-size: 0.9rem;/*******Tamaño letra modificado*****/
+  margin-bottom: 30px;
+}
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.precio {
+  color: #e67e22;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card .btn {
+  background: #f1c40f;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #000;
+}
+
+.card .btn:hover {
+  background: #d4ac0d;
+}
+
+
+
+
+
+/* El nav ocupa el espacio entre logo e iconos y centra su lista */
+nav {
+  flex: 1;                     /* toma el espacio disponible entre logo e iconos */
+  display: flex;
+  justify-content: center;     /* centra la <ul> dentro del nav */
+}
+
+nav ul {
+  display: flex;
+  gap: 28px;                   /* espacio entre títulos */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+/* Cada item del menú */
+nav ul li {
+  position: relative;          /* necesario para posicionar el dropdown */
+}
+
+/* enlaces del menú */
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 8px 6px;            /* clickable area */
+  display: inline-block;
+}
+
+/* dropdown (submenú) */
+.dropdown .dropdown-content {
+  display: none;
+  position: absolute;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 450px; /* Ancho cómodo para 3 columnas */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  z-index: 100;
+  
+  /* Sistema de rejilla para los nombres */
+  display: none; /* Se activa con el hover del padre */
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 10px;
+}
+
+.dropdown:hover .dropdown-content { display: grid; }
+
+.conten {
+  cursor: pointer;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #333;
+  text-align: center;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  border: 1px solid #eee;
+}
+
+.conten:hover {
+  background-color: #1abc9c; /* Tu color principal */
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Ajuste para móviles */
+@media (max-width: 768px) {
+  .dropdown-content {
+    width: 280px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* iconos de la derecha, no se mueven */
+.iconos {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* si tienes regla previa nav a { margin: ... } la anulamos */
+nav a { margin: 0; }
+
+/* pequeño hover */
+nav ul li a:hover { color: #ffffff; }
+
+
+
+
+/* ===== FOOTER INICIO===== */
+footer {
+  background: #40b8a3; /* Verde agua */
+  color: #000;
+  font-size: 0.95rem;
+  margin-top: 50px;
+}
+
+.footer-contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  padding: 40px 60px;
+  border-bottom: 1px solid rgba(0,0,0,0.2);
+}
+
+.footer-col h4 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-col p {
+  margin: 8px 0;
+}
+
+.footer-col a {
+  color: #000;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col a:hover {
+  color: #fff;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.redes a {
+  font-size: 1.4rem;
+  margin-right: 12px;
+  color: #000;
+  transition: color 0.3s;
+}
+
+.redes a:hover {
+  color: #000000;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: #38a18e;
+  font-size: 0.9rem;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+.metodos-pago img {
+  height: 25px;
+  margin-left: 10px;
+}
+
+.productos {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.productos h2 {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+}
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.precio {
+  color: #f1c40f;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card .btn {
+  background: #f1c40f;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #000;
+}
+
+.card .btn:hover {
+  background: #d4ac0d;
+}
+
+.payment-icons img {
+  height: 25px;
+  margin: 0 5px;
+}
+
+
+/* responsiveness */
+@media (max-width:880px){
+  .hero-grid{flex-direction:column}
+  .main-nav{display:none}
+  .footer-grid{grid-template-columns:1fr}
+}
+
+
+/* ===== DROPDOWN MARCAS ===== */
+/* ===== DROPDOWN MARCAS (Optimizado sin imágenes) ===== */
+.dropdown-marcas {
+  display: none;
+  position: absolute;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 450px; /* Ancho cómodo para 3 columnas */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  z-index: 100;
+  
+  /* Sistema de rejilla para los nombres */
+  display: none; /* Se activa con el hover del padre */
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 10px;
+}
+
+/* Mostramos el dropdown como grid al pasar el mouse */
+.dropdown:hover .dropdown-marcas {
+  display: grid;
+}
+
+/* Crea un puente invisible arriba del menú */
+.dropdown-content::before, 
+.dropdown-marcas::before {
+  content: "";
+  position: absolute;
+  top: -15px; /* Este valor debe ser igual o mayor al espacio que dejaste en top: calc(100% + 8px) */
+  left: 0;
+  width: 100%;
+  height: 15px; /* Grosor del puente */
+  display: block;
+}
+
+
+.dropdown .dropdown-content,
+.dropdown-marcas {
+  top: 100%; /* Elimina el +8px */
+  /* El resto de tu código se queda igual */
+}
+
+.marca {
+  cursor: pointer;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #333;
+  text-align: center;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  border: 1px solid #eee;
+}
+
+.marca:hover {
+  background-color: #40b8a3; /* Tu color principal */
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Ajuste para móviles */
+@media (max-width: 768px) {
+  .dropdown-marcas {
+    width: 280px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* ===== CONTACTO ===== */
+.contacto {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.contacto h2 {
+  font-size: 1.6rem;
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+.contacto-info {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  text-align: left;
+}
+
+.contacto-info p {
+  font-size: 1.1rem;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contacto-info i {
+  color: #40b8a3;
+}
+
+/* ===== PANEL DE BÚSQUEDA ===== */
+.search-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.search-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+#searchInput {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#searchClose {
+  background: #40b8a3;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.user-page {
+ font-size: 1.0rem;
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+.user-card {
+max-width: 600px;
+  margin: 0 auto 30px;
+  text-align: left;
+}
+
+.user-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  font-size: 1.0rem;
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+
+
+/* ===== LOGIN ===== */
+.login-page {
+  min-height: calc(100vh - 80px); /* resta el header */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: #fff;
+  padding: 30px 35px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.login-card h1 {
+  margin-bottom: 25px;
+}
+
+/* Inputs con iconos */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f2f2f2;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.input-group i {
+  margin-right: 10px;
+  color: #40b8a3;
+  font-size: 18px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 15px;
+}
+
+/* Botones */
+/* Botones login */
+.login-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.login-actions .btn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Botón principal */
+.login-actions .btn {
+  background-color: #f1c40f;
+  color: #000;
+}
+
+.login-actions .btn:hover {
+  background-color: #d4ac0d;
+}
+
+/* Botón secundario */
+.login-actions .btn-outline {
+  background: transparent;
+  border: 2px solid #40b8a3;
+  color: #40b8a3;
+}
+
+.login-actions .btn-outline:hover {
+  background: #40b8a3;
+  color: #fff;
+}
+
+/* ===== BUSCADOR ===== */
+.search-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.search-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+#searchResults {
+  list-style: none;
+  padding: 0;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+#searchResults li {
+  padding: 8px;
+  cursor: pointer;
+}
+
+#searchResults li:hover {
+  background: #f1f1f1;
+}
+
+.carrito {
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.item-carrito {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.item-carrito img {
+  width: 80px;
+  border-radius: 10px;
+}
+
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+
+  .grid-productos {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+/* ===== FORZAR ESTILO PRODUCTOS EN TODAS LAS PÁGINAS (CORREGIDO) ===== */
+.productos {
+  flex-grow: 1; /* Permite que la sección ocupe todo el espacio derecho disponible */
+  width: 100%;
+  padding: 20px 40px 60px 40px; /* Reducimos el padding de arriba para que se alinee con los filtros */
+}
+
+.productos h1,
+.productos h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #222;
+  text-align: center;
+}
+
+.grid-productos {
+  display: grid;
+  /* CAMBIO CLAVE: auto-fill en vez de auto-fit para que no se estiren feo cuando haya poquitos productos */
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 25px;
+  width: 100%;
+  align-items: stretch; /* Obliga a todas las tarjetas de la fila a medir lo mismo */
+}
+
+/* Ajustamos las tarjetas hijas de este contenedor para que se ordenen bien */
+.grid-productos .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.grid-productos .card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain; /* Controla que las fotos de comida o juguetes no se rompan ni se deformen */
+  margin-bottom: 15px;
+}
+
+
+
+/* ===== BUSCADOR ===== */
+.search-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.search-box {
+  background: #fff;
+  width: 90%;
+  max-width: 500px;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#searchResults {
+  margin-top: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+#searchResults li {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+#searchResults li:hover {
+  background: #f2f2f2;
+}
+
+
+.carrito {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px;
+}
+
+.item-carrito {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.carrito-total {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.carrito-total button {
+  padding: 10px 20px;
+  background: #40b8a3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.item-carrito {
+  display: grid;
+  grid-template-columns: 2fr 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.eliminar {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.eliminar:hover {
+  transform: scale(1.2);
+}
+
+/* Contenedor de la notificación */
+.notificacion {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #40b8a3; /* El verde de tu header */
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 3000;
+  
+  /* Estado inicial: invisible */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+}
+
+/* Clase que activaremos con JS */
+.notificacion.mostrar {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.search-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.search-box {
+  background: white;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+  position: relative;
+}
+
+#searchClose {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#searchResults {
+  margin-top: 15px;
+}
+
+.resultado {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.resultado:hover {
+  background: #f2f2f2;
+}
+
+.no-resultados {
+  color: #999;
+  text-align: center;
+  margin-top: 10px;
+}
+
+
+.marca {
+  cursor: pointer;
+  transition: transform 0.3s;
+  
+  
+}
+
+.marca:hover {
+  transform: scale(1.1);
+}
+
+
+#contador-carrito {
+  background: #40b8a3;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  margin-left: 4px;
+}
+
+
+
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background: #40b8a3;
+  box-shadow: 0 4px 9px rgb(255, 254, 254); /* Sombra suave moderna */
+  position: sticky; /* Se queda fijo al hacer scroll */
+  top: 0;
+  z-index: 1000;
+}
+
+.logo img {
+  height: 50px; /* Ajusta el tamaño para que no descuadre el menú */
+  width: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffffff; /* Un color naranja/coral le da vida */
+}
+
+
+
+
+
+/* Estilos para las Categorías Circulares */
+.categorias-home {
+  padding: 50px 5%;
+  text-align: center;
+  background-color: #fdfdfd; /* Un fondo casi blanco para que resalten las burbujas */
+}
+
+.categorias-home h2 {
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.contenedor-categorias {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap; /* Para que en celulares se acomoden solas */
+}
+
+.categoria-burbuja {
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.img-container {
+  width: 120px;
+  height: 120px;
+  background: #ffffff;
+  border-radius: 50%; /* Esto hace el círculo perfecto */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1); /* Sombra moderna */
+  border: 3px solid transparent;
+  transition: all 0.3s ease;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.img-container img {
+  width: 60%; /* Ajusta el tamaño del icono dentro del círculo */
+  height: auto;
+}
+
+/* EFECTOS AL PASAR EL MOUSE */
+.categoria-burbuja:hover {
+  transform: translateY(-10px); /* Sube un poquito */
+}
+
+.categoria-burbuja:hover .img-container {
+  border-color: #e25f5f; /* Cambia al color de tu marca */
+  box-shadow: 0 12px 20px rgba(255, 107, 107, 0.2);
+}
+
+.categoria-burbuja p {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+
+
+
+
+
+/* Esto separa el Sidebar del Grid */
+.layout-principal {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 20px 5%;
+}
+
+.sidebar-filtros {
+  width: 200px;
+  flex-shrink: 0; /* Que no se aplaste */
+  text-align: left;
+}
+
+.grid-productos {
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Organiza las cards[cite: 4] */
+  gap: 20px;
+}
+
+.titulo-pagina {
+  width: 100%;
+  text-align: center;
+  margin: 30px 0;
+}
+
+
+
+.grid-productos {
+    flex-grow: 1; /* Esto es lo que quita el espacio de la derecha */
+    width: 100%;
+    display: grid;
+    /* Ajustamos para que quepan más productos por fila si hay espacio */
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    gap: 20px;
+    padding-right: 5%; /* Un pequeño margen para que no toque el borde del navegador */
+}
+
+.layout-principal {
+    display: flex;
+    width: 100%; /* Asegura que el contenedor principal use toda la pantalla */
+    gap: 20px;
+}
+
+
+
+
+
+
+.card img {
+    width: 100%;
+    height: 220px;       /* Altura fija para todas las fotos */
+    object-fit: contain; /* Evita que la imagen se estire o se corte */
+    background: #fdfdfd; /* Fondo sutil para resaltar el producto */
+    padding: 10px;
+    border-radius: 10px;
+    /* Botón principal */
+}
+
+.sidebar-filtros {
+  width: 250px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.grupo-filtro {
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column; /* Esto pone las opciones una debajo de otra */
+  gap: 12px;             /* Espacio elegante entre cada opción */
+}
+
+.grupo-filtro h4 {
+  font-size: 1.0rem;
+  color: #333;
+  margin-bottom: 10px;
+  border-left: 4px solid #f76262; /* Un detalle moderno: una barrita de color */
+  padding-left: 10px;
+}
+
+.grupo-filtro label {
+  font-size: 0.95rem;
+  color: #555;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: color 0.3s;
+}
+
+.grupo-filtro label:hover {
+  color: #f76262; 
+}
+
+/* Estilo para los cuadritos (opcional) */
+input[type="checkbox"], input[type="radio"] {
+  accent-color: #f76262; 
+  width: 18px;
+  height: 18px;
+}
+
+
+.sidebar-filtros h3 {
+    font-size: 1.0rem;      /* Un poco más grande para que destaque */
+    margin-bottom: 30px;    /* <--- ESTO crea el espacio que buscas */
+    color: #222;
+    font-weight: 800;
+    text-transform: uppercase; /* Opcional: para un look más profesional */
+    border-bottom: 2px solid #f76262; /* Línea decorativa debajo del título */
+    padding-bottom: 10px;
+}
+
+
+.titulo-pagina, .titulo-seccion {
+    font-size: 1.8rem;       /* Tamaño reducido (antes estaba en 2.5rem o más) */
+    text-align: center;
+    margin-top: 20px;      /* Espacio con el header */
+    margin-bottom: 30px;   /* Espacio con los productos y filtros */
+    color: #333;           /* Color gris oscuro profesional */
+    font-weight: 700;      /* Grosor de la letra */
+    letter-spacing: -1px;  /* Toque moderno: letras un poco más juntas */
+}
+
+.titulo-pagina::after {
+    content: "";
+    display: block;
+    width: 60px;          /* Ancho de la línea */
+    height: 4px;          /* Grosor de la línea */
+    background: #f76262;  /* El color de tu marca */
+    margin: 15px auto 0;  /* Centra la línea debajo del texto */
+    border-radius: 2px;
+}
+
+
+
+
+/* Fondo de la pantalla de registro */
+.body-registro {
+  background-color: #f7f9fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: inherit; /* Mantiene la misma fuente de tu web */
+}
+
+/* Contenedor principal de la tarjeta */
+.contenedor-registro {
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+}
+
+.tarjeta-registro {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+/* Cabecera del formulario */
+.registro-header h2 {
+  color: #ff6b6b; /* Tu color de marca */
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.registro-header p {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 30px;
+}
+
+/* Campos de entrada de datos */
+.campo-registro {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.campo-registro label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.campo-registro input {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* Efecto al hacer clic en un campo */
+.campo-registro input:focus {
+  border-color: #ff6b6b;
+  box-shadow: 0 0 8px rgba(255, 107, 107, 0.15);
+}
+
+/* Checkbox de términos */
+.campo-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  text-align: left;
+  margin-bottom: 25px;
+  font-size: 0.85rem;
+  color: #666;
+  cursor: pointer;
+}
+
+.campo-check input {
+  accent-color: #ff6b6b; /* Mismo color del botón */
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+}
+
+/* Botón de enviar */
+.btn-registro {
+  width: 100%;
+  padding: 14px;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-registro:hover {
+  background-color: #e55a5a;
+  transform: translateY(-2px);
+}
+
+/* Enlace inferior */
+.registro-footer {
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.registro-footer a {
+  color: #ff6b6b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.registro-footer a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
+.btn-registrate-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none; /* Quita la línea de enlace tradicional */
+  
+  /* Mantén las medidas exactas de tu diseño original */
+  padding: 12px 30px; 
+  border: 2px solid #20b2aa; /* El color verde agua de tu borde */
+  color: #20b2aa;            /* El mismo verde para el texto */
+  background-color: transparent;
+  border-radius: 50px;       /* El mismo estilo redondeado */
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Efecto hover elegante al pasar el cursor */
+.btn-registrate-link:hover {
+  background-color: #20b2aa;
+  color: white;
+}
+
+.btn-reiniciar {
+  width: 100%;
+  padding: 10px;
+  background-color: #f44336; /* Rojo suave */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 15px;
+  transition: background 0.3s;
+}
+
+.btn-reiniciar:hover {
+  background-color: #d32f2f;
+}
+
+.btn-reiniciar i {
+  margin-right: 8px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espacio entre imagen y texto */
+    text-decoration: none;
+}
+
+.logo img {
+    height: 70px !important; /* Forzamos el tamaño a 100px */
+    width: auto !important;
+    transition: transform 0.3s ease;
+}
+
+.logo h2 {
+  color: white; /* o el color que tengas en tu header */
+    transition: transform 0.3s ease; /* Para que las letras también se muevan */
+    margin: 0;
+}
+
+/* 2. Efecto HOVER para ambos (Imagen y Letras) */
+.logo:hover img, 
+.logo:hover h2 {
+    transform: scale(1.1); /* Ambos crecen un 10% al mismo tiempo */
+}
+
+
+
+/* El contenedor de los productos */
+.grid-productos {
+  flex-grow: 1;
+  width: 100%;
+  display: grid;
+  /* Crea columnas automáticas de mínimo 250px */
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+  gap: 25px; /* Espacio uniforme entre tarjetas */
+  align-items: stretch; /* <--- CLAVE: Obliga a todas las cards de una fila a medir lo mismo */
+}
+
+/* La tarjeta individual del producto */
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  
+  /* Usamos flexbox dentro de la card para que los botones queden alineados abajo */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+}
+
+/* Estabilizar las imágenes para que midan igual */
+.card img {
+  width: 100%;
+  height: 180px;       /* Altura fija para la zona de fotos */
+  object-fit: contain; /* Evita que las fotos de bultos de comida se deformen */
+  margin-bottom: 15px;
+}
+
+
+
+
+
+/* ==========================================
+   BUSCADOR MODERNO INLINE
+========================================== */
+.search-container-modern {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 25px;
+  padding: 6px 14px;
+  transition: background 0.3s;
+}
+.search-container-modern:focus-within {
+  background: rgba(255,255,255,0.25);
+}
+.search-icon {
+  color: white;
+  margin-right: 8px;
+  font-size: 14px;
+}
+.search-input-modern {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 14px;
+  width: 200px;
+}
+.search-input-modern::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+.resultados-flotantes {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  list-style: none;
+  padding: 6px 0;
+  margin: 0;
+  z-index: 999;
+  display: none;
+  max-height: 260px;
+  overflow-y: auto;
+}
+.resultados-flotantes li {
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  transition: background 0.2s;
+}
+.resultados-flotantes li:hover {
+  background: #f0f7ff;
+  color: #4a90d9;
+}
+
+/* ==========================================
+   CARRITO MEJORADO
+========================================== */
+.carrito {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.carrito h2 {
+  margin-bottom: 24px;
+  font-size: 1.8rem;
+}
+.item-carrito {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  flex-wrap: wrap;
+}
+.item-nombre {
+  flex: 1;
+  font-weight: 500;
+  min-width: 180px;
+}
+.item-controles {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn-cantidad {
+  background: #f0f0f0;
+  border: none;
+  border-radius: 6px;
+  width: 30px;
+  height: 30px;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+.btn-cantidad:hover { background: #e0e0e0; }
+.item-cantidad {
+  font-weight: 600;
+  min-width: 24px;
+  text-align: center;
+}
+.item-precio {
+  font-weight: 700;
+  color: #222;
+  min-width: 80px;
+  text-align: right;
+}
+.eliminar {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+.eliminar:hover { opacity: 1; }
+.carrito-total {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.carrito-total h3 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+.carrito-vacio {
+  text-align: center;
+  padding: 60px 20px;
+  color: #888;
+}
+.carrito-vacio p { font-size: 1.2rem; margin-bottom: 20px; }
+
+/* ==========================================
+   PERFIL USUARIO
+========================================== */
+.login-page {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #f8f9fa;
+}
+.login-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+.login-card h1 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+  text-align: center;
+}
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1.5px solid #ddd;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  transition: border-color 0.3s;
+}
+.input-group:focus-within { border-color: #4a90d9; }
+.input-group i { color: #aaa; }
+.input-group input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+}
+.login-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+.btn-registrate-link {
+  text-align: center;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 10px;
+  border-radius: 10px;
+  transition: background 0.2s;
+}
+.btn-registrate-link:hover { background: #f5f5f5; }
+
+/* Mensaje error/éxito registro */
+.registro-msg {
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.registro-msg.error { background: #fff0f0; color: #c0392b; }
+.registro-msg.exito { background: #f0fff4; color: #27ae60; }
+
+/* Fix CSS registro (ruta de estilos en registro.html) */
+.body-registro {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e8f4ff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+.contenedor-registro {
+  width: 100%;
+  max-width: 500px;
+}
+.tarjeta-registro {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+.registro-header { text-align: center; margin-bottom: 30px; }
+.registro-header h2 { font-size: 1.8rem; color: #222; margin-bottom: 8px; }
+.registro-header p { color: #888; font-size: 15px; }
+.registro-logo { text-decoration: none; }
+.form-registro { display: flex; flex-direction: column; gap: 0; }
+.campo-registro { margin-bottom: 18px; }
+.campo-registro label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 14px; color: #555; }
+.campo-registro input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+.campo-registro input:focus { border-color: #4a90d9; }
+.campo-check { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 20px; }
+.campo-check label { font-size: 13px; color: #666; line-height: 1.4; }
+.btn-registro {
+  background: linear-gradient(135deg, #4a90d9, #357abd);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+.btn-registro:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(74,144,217,0.4); }
+.registro-footer { text-align: center; margin-top: 20px; color: #888; font-size: 14px; }
+.registro-footer a { color: #333; text-decoration: none; font-weight: 600; }
+
+/* Email copiable */
+#emailCopiar {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+#emailCopiar:hover { opacity: 0.7; }
+
+/* ==========================================
+   HIGHLIGHT BUSCADOR - producto encontrado
+========================================== */
+@keyframes highlightPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(244, 196, 48, 0.8), 0 4px 12px rgba(0,0,0,0.05); }
+  40%  { box-shadow: 0 0 0 18px rgba(244, 196, 48, 0), 0 4px 12px rgba(0,0,0,0.05); }
+  100% { box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+}
+.card-highlight {
+  animation: highlightPulse 1.2s ease 2;
+  outline: 3px solid #f4c430;
+  outline-offset: 3px;
+}

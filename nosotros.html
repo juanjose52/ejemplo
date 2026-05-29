@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acerca de Nosotros - Happy Pets</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo"><img src="img/Logo.png"><h2>HAPPY PETS</h2></a>
+    <nav><ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="perros.html">Perros</a></li>
+      <li><a href="gatos.html">Gatos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul></nav>
+    <div class="iconos">
+      <div class="search-container-modern">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" id="searchInput" placeholder="Buscar en Happy Pets..." class="search-input-modern">
+        <ul id="searchResults" class="resultados-flotantes"></ul>
+      </div>
+      <a href="user.html" class="icon-user">👤</a>
+      <a href="carrito.html" class="icon-carrito">🛒 <span id="contador-carrito">0</span></a>
+    </div>
+  </header>
+  <main style="max-width:800px; margin:60px auto; padding:0 20px;">
+    <h1 style="margin-bottom:20px;">Acerca de Nosotros</h1>
+    <p style="line-height:1.8; color:#555; font-size:16px;">Happy Pets es una tienda especializada en productos para mascotas ubicada en Medellín, Colombia. Nuestro objetivo es ofrecerte los mejores productos para la salud, nutrición y bienestar de tus animales, con precios justos y atención personalizada.</p>
+    <br>
+    <a href="index.html" class="btn" style="display:inline-block;">Volver al inicio</a>
+  </main>
+  <script src="JS/app.js"></script>
+  <div id="notificacion-carrito" class="notificacion"></div>
+</body>
+</html>

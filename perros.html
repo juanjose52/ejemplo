@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perros - Happy Pets</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="index.html" class="logo">
+      <img src="img/Logo.png">
+      <h2>HAPPY PETS</h2>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="perros.html">Perros</a></li>
+        <li><a href="gatos.html">Gatos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="iconos">
+      <div class="search-container-modern">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" id="searchInput" placeholder="Buscar en Happy Pets..." class="search-input-modern">
+        <ul id="searchResults" class="resultados-flotantes"></ul>
+      </div>
+      <a href="user.html" class="icon-user">👤</a>
+      <a href="carrito.html" class="icon-carrito">
+        🛒 <span id="contador-carrito">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="contenedor-perros">
+    <h1 class="titulo-pagina">Productos para Perros</h1>
+
+    <div class="layout-principal">
+
+      <!-- SIDEBAR FILTROS -->
+      <aside class="sidebar-filtros">
+        <h3>Filtrar por</h3>
+
+        <div class="grupo-filtro">
+          <h4>Categoría</h4>
+          <label><input type="checkbox" class="filtro-check filtro-categoria" value="comida"> Comida</label>
+          <label><input type="checkbox" class="filtro-check filtro-categoria" value="juguetes"> Juguetes</label>
+          <label><input type="checkbox" class="filtro-check filtro-categoria" value="higiene"> Higiene</label>
+          <label><input type="checkbox" class="filtro-check filtro-categoria" value="medicamentos"> Medicamentos</label>
+          <label><input type="checkbox" class="filtro-check filtro-categoria" value="accesorios"> Accesorios</label>
+        </div>
+
+        <div class="grupo-filtro">
+          <h4>Etapa de vida</h4>
+          <label><input type="radio" name="etapa" class="filtro-etapa" value="cachorro"> Cachorro</label>
+          <label><input type="radio" name="etapa" class="filtro-etapa" value="adulto"> Adulto</label>
+          <label><input type="radio" name="etapa" class="filtro-etapa" value="senior"> Senior</label>
+        </div>
+
+        <div class="grupo-filtro">
+          <h4>Precio</h4>
+          <label><input type="radio" name="precio" class="filtro-precio" value="0-30000"> $0 - $30.000</label>
+          <label><input type="radio" name="precio" class="filtro-precio" value="30000-80000"> $30.000 - $80.000</label>
+          <label><input type="radio" name="precio" class="filtro-precio" value="80000+"> Más de $80.000</label>
+        </div>
+
+        <div class="grupo-filtro">
+          <h4>Marcas</h4>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="royal canin"> Royal Canin</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="hill's"> Hill's</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="pedigree"> Pedigree</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="dog chow"> Dog Chow</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="chunky"> Chunky</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="agility gold"> Agility Gold</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="canamor"> CanAmor</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="dentalife"> Dentalife</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="nupec"> Nupec</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="nature's miracle"> Nature's Miracle</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="zeedog"> Zeedog</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="kong"> KONG</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="ferplast"> Ferplast</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="petys"> Petys</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="nexgard"> NexGard</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="galgocal"> Galgocal</label>
+          <label><input type="checkbox" class="filtro-check filtro-marca" value="trixie"> Trixie</label>
+        </div>
+
+        <div class="grupo-filtro">
+          <button id="btn-reiniciar" class="btn-reiniciar">
+            <i class="fa-solid fa-rotate-right"></i> Reiniciar Filtros
+          </button>
+        </div>
+      </aside>
+
+      <!-- GRID DE PRODUCTOS -->
+      <section class="grid-productos">
+
+        <div class="card" data-categoria="juguetes" data-etapa="adulto" data-precio="68000" data-marca="kong">
+          <img src="img/mordedor_rellenable_kong.jpg" alt="KONG Mordedor">
+          <h3>KONG Mordedor Rellenable Classic Caucho Natural XL</h3>
+          <p class="precio">$68.000</p>
+          <button class="btn agregar-carrito" data-nombre="KONG Mordedor Rellenable Classic Caucho Natural XL" data-precio="68000">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="accesorios" data-etapa="todas" data-precio="200000" data-marca="trixie">
+          <img src="img/cama_perro.jpg" alt="Cama perro">
+          <h3>Trixie Cama "Talis" 60x50 cm (Gris)</h3>
+          <p class="precio">$200.000</p>
+          <button class="btn agregar-carrito" data-nombre="Trixie Cama Talis 60x50 cm" data-precio="200000">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="higiene" data-etapa="todas" data-precio="22000" data-marca="canamor">
+          <img src="img/shampoo_perro.jpg" alt="Shampoo CanAmor">
+          <h3>CanAmor Shampoo Insecticida x 230 ML</h3>
+          <p class="precio">$22.000</p>
+          <button class="btn agregar-carrito" data-nombre="CanAmor Shampoo Insecticida 230 ML" data-precio="22000">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="higiene" data-etapa="adulto" data-precio="28000" data-marca="petys">
+          <img src="img/petys_shampooperros.jpg" alt="Shampoo Petys">
+          <h3>Petys Shampoo para perros con repelente pulgas 235 ml</h3>
+          <p class="precio">$28.000</p>
+          <button class="btn agregar-carrito" data-nombre="Petys Shampoo repelente pulgas 235 ml" data-precio="28000">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="comida" data-etapa="cachorro" data-precio="170000" data-marca="dog chow">
+          <img src="img/dog_chow_cachorro_mediano.jpg" alt="Dog Chow">
+          <h3>Dog Chow Cachorro Mediano y Grande 17 Kgs</h3>
+          <p class="precio">$170.000</p>
+          <button class="btn agregar-carrito" data-nombre="Dog Chow Cachorro Mediano y Grande 17 Kgs" data-precio="170000">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="accesorios" data-etapa="adulto" data-precio="98300" data-marca="zeedog">
+          <img src="img/arnes_pechera_perro.jpg" alt="Arnés Zeedog">
+          <h3>Zeedog Glitch Error 410 Arnés Air Mesh para Perros</h3>
+          <p class="precio">$98.300</p>
+          <button class="btn agregar-carrito" data-nombre="Zeedog Glitch Error 410 Arnés Air Mesh" data-precio="98300">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="medicamentos" data-etapa="adulto" data-precio="37600" data-marca="nexgard">
+          <img src="img/nexgard_antipulgas_perros medianos.jpg" alt="NexGard">
+          <h3>NexGard Antipulgas para Perros de 4.1 a 10 Kg</h3>
+          <p class="precio">$37.600</p>
+          <button class="btn agregar-carrito" data-nombre="NexGard Antipulgas 4.1-10 Kg" data-precio="37600">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="accesorios" data-etapa="cachorro" data-precio="54000" data-marca="ferplast">
+          <img src="img/comedero_perros.jpg" alt="Comedero perro">
+          <h3>Comedero Duo Feed Perros</h3>
+          <p class="precio">$54.000</p>
+          <button class="btn agregar-carrito" data-nombre="Comedero Duo Feed Perros" data-precio="54000">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="higiene" data-etapa="adulto" data-precio="57000" data-marca="ferplast">
+          <img src="img/cepillo_doble_funcion_perro.jpg" alt="Cepillo Ferplast">
+          <h3>Ferplast Cepillo Doble Combinado Premium Gro</h3>
+          <p class="precio">$57.000</p>
+          <button class="btn agregar-carrito" data-nombre="Ferplast Cepillo Doble Premium Gro" data-precio="57000">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="higiene" data-etapa="todas" data-precio="37900" data-marca="nature's miracle">
+          <img src="img/naturesmiracle-elimina_olores_perro.jpg" alt="Nature's Miracle">
+          <h3>Nature's Miracle Eliminador de Manchas y Olores 32 oz</h3>
+          <p class="precio">$37.900</p>
+          <button class="btn agregar-carrito" data-nombre="Nature's Miracle Eliminador Manchas Olores 32oz" data-precio="37900">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="medicamentos" data-etapa="todas" data-precio="5700" data-marca="galgocal">
+          <img src="img/galgocal 200 (2.5 - 10kg).jpg" alt="Galgocal 200">
+          <h3>Galgocal 200 gr x 2 tabletas (2.5 - 10 kg) Antiparasitario</h3>
+          <p class="precio">$5.700</p>
+          <button class="btn agregar-carrito" data-nombre="Galgocal 200 Antiparasitario 2.5-10kg" data-precio="5700">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="medicamentos" data-etapa="todas" data-precio="14600" data-marca="galgocal">
+          <img src="img/galgocal 600 (10 - 20kg).jpg" alt="Galgocal 600">
+          <h3>Galgocal 600 gr x 2 tabletas (10 - 20 kg) Antiparasitario</h3>
+          <p class="precio">$14.600</p>
+          <button class="btn agregar-carrito" data-nombre="Galgocal 600 Antiparasitario 10-20kg" data-precio="14600">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="comida" data-etapa="adulto" data-precio="45000" data-marca="chunky">
+          <img src="img/chunky_snack_perro.jpg" alt="Chunky">
+          <h3>Chunky Snack para Perros</h3>
+          <p class="precio">$45.000</p>
+          <button class="btn agregar-carrito" data-nombre="Chunky Snack para Perros" data-precio="45000">Añadir al carrito</button>
+        </div>
+
+        <div class="card" data-categoria="accesorios" data-etapa="adulto" data-precio="46000" data-marca="ferplast">
+          <img src="img/juguete_perro.jpg" alt="Juguete perro">
+          <h3>Juguete para Perro</h3>
+          <p class="precio">$46.000</p>
+          <button class="btn agregar-carrito" data-nombre="Juguete para Perro" data-precio="46000">Añadir al carrito</button>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <script src="JS/app.js"></script>
+  <div id="notificacion-carrito" class="notificacion"></div>
+</body>
+</html>

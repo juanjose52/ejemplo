@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Pets</title>
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- Librería de iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+
+
+
+
+<body>
+
+   <!-- HEADER -->
+  <header>
+  <a href="index.html" class="logo">
+    <img src="img/Logo.png">
+    <h2>HAPPY PETS</h2>
+  </a>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="perros.html">Perros</a></li>
+      <li><a href="gatos.html">Gatos</a></li>
+      
+  
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+<div class="iconos">
+    <!-- BARRA DE BÚSQUEDA MODERNA ÚNICA -->
+    <div class="search-container-modern">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <input type="text" id="searchInput" placeholder="Buscar en Happy Pets..." class="search-input-modern">
+      <ul id="searchResults" class="resultados-flotantes"></ul>
+    </div>
+
+    <!-- ICONOS DE USUARIO Y CARRITO -->
+    <a href="user.html" class="icon-user">👤</a>
+    <a href="carrito.html" class="icon-carrito">
+      🛒 <span id="contador-carrito">0</span>
+    </a>
+  </div>
+</header>
+
+
+
+<main class="contenedor-perros">
+    <!-- 1. TÍTULO ARRIBA DE TODO -->
+    <h1 class="titulo-pagina">Snacks / Premios</h1>
+
+    <div class="layout-principal">
+      
+      <!-- 2. SIDEBAR DE FILTROS A LA IZQUIERDA -->
+      <aside class="sidebar-filtros">
+  <h3>Filtrar por</h3>
+  
+  <div class="grupo-filtro">
+    <h4>Perros</h4>
+    <label><input type="checkbox" class="filtro-check">Alimento Húmedo para Perros</label>
+    <label><input type="checkbox" class="filtro-check">Alimento Natural para Perros</label>
+    <label><input type="checkbox" class="filtro-check">Dentales para Perros</label>
+
+</div>
+
+  <div class="grupo-filtro">
+    <h4>Gatos</h4>
+    <label><input type="checkbox" class="filtro-check">Alimento Húmedo para Gatos</label>
+    <label><input type="checkbox" class="filtro-check">Alimento Natural para Gatos</label>
+    <label><input type="checkbox" class="filtro-check">Inaba</label>
+    <label><input type="checkbox" class="filtro-check">7 Vidas</label>
+    <label><input type="checkbox" class="filtro-check">BR for CAT</label>
+</div> 
+
+  <div class="grupo-filtro">
+    <h4>Precio</h4>
+    <label><input type="radio" name="precio"> $0 - $30.000</label>
+    <label><input type="radio" name="precio"> $30.000 - $80.000</label>
+     <label><input type="radio" name="precio"> Mas de $80.000</label>
+  </div>
+
+<div class="grupo-filtro">
+  <h4>Marcas</h4>
+  <label><input type="checkbox" class="filtro-check"> Royal Canin</label>
+  <label><input type="checkbox" class="filtro-check"> Hill's</label>
+  <label><input type="checkbox" class="filtro-check"> Pedigree</label>
+  <label><input type="checkbox" class="filtro-check"> Dog Chow</label>
+  <label><input type="checkbox" class="filtro-check"> Whiskas</label>
+  <label><input type="checkbox" class="filtro-check"> Chunky</label>
+  <label><input type="checkbox" class="filtro-check">CanAmor</label>
+  <label><input type="checkbox" class="filtro-check"> Dentalife</label>
+</div>
+
+<div class="grupo-filtro">
+    <button id="btn-reiniciar" class="btn-reiniciar">
+      <i class="fa-solid fa-rotate-right"></i> Reiniciar Filtros
+    </button>
+  </div>
+
+</aside>
+
+
+     
+  <section class="grid-productos">
+        
+        <div class="card">
+          <img src="img/7vidas_snack_cremoso.jpg" alt="Snacks Gato">
+          <h3>7 Vidas Cremoso x 16 g para Gatos Adultos x 6 und</h3>
+          <p class="precio">$11.000</p>
+          <button class="btn agregar-carrito" data-nombre="7 Vidas Cremoso x 16 g para Gatos Adultos x 6 und" data-precio="11000">
+            Añadir al carrito
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="img/chunky_snack_perro.jpg" alt="Snacks Perro">
+          <h3>Nutri-Bar Perros Chunky </h3>
+          <p class="precio">$12.900</p>
+          <button class="btn agregar-carrito" data-nombre="Chunky Menú Natural Nutri-Bar Perros" data-precio="12900">
+            Añadir al carrito
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="img/BR_snacks_gatos.jpg" alt="Snacks Gatos">
+          <h3>BR for CAT Snacks Nuggets - Equilibrio/Balance 60g</h3>
+          <p class="precio">$7.700</p>
+          <button class="btn agregar-carrito" data-nombre="BR for CAT Snacks Nuggets - Equilibrio/Balance de 60g" data-precio="7700">
+            Añadir al carrito
+          </button>
+        </div> <div class="card">
+          <img src="img/chunky_gomitas.jpg" alt="Snacks Gatos">
+          <h3>Delidog Mix Gomitas Chunky 280 g</h3>
+          <p class="precio">$55.100</p>
+          <button class="btn agregar-carrito" data-nombre="Chunky Delidog Mix Gomitas para perros" data-precio="55100">
+            Añadir al carrito
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="img/inaba_snack_gatos.jpg" alt="Snacks Gatos">
+          <h3>Snack Churu Gato 10 Piezas Tuna Varieties</h3>
+          <p class="precio">$31.400</p>
+          <button class="btn agregar-carrito" data-nombre="Churu Snack Gato 10 Piezas Tuna Varieties" data-precio="31400">
+            Añadir al carrito
+          </button>
+        </div>
+
+      <div class="card">
+          <img src="img/dentalife_perros.jpg" alt="Cuidado Dental Perro">
+          <h3>Purina Dentalife Razas Grandes x 196 Gr</h3>
+          <p class="precio">$23.400</p>
+          <button class="btn agregar-carrito" data-nombre="Dentalife Razas Grandes Rg x 196 Gr" data-precio="23400">
+            Añadir al carrito
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="img/chunky_gomas.jpg" alt="Snacks Perro">
+          <h3>Snacks Chunky DeliDog - Mix Gomas  280 g</h3>
+          <p class="precio">$18.000</p>
+          <button class="btn agregar-carrito" data-nombre="Chunky Snacks DeliDog Mix Gomas 280 g" data-precio="18000">
+            Añadir al carrito
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="img/agilitygold_premios.jpg" alt="Premios Perro">
+          <h3>Agility Gold Premios x 250 Gr</h3>
+          <p class="precio">$22.800</p>
+          <button class="btn agregar-carrito" data-nombre="Agility Gold Premios x 250 Gr" data-precio="22800">
+            Añadir al carrito
+          </button>
+        </div>
+
+
+      <div class="card">
+          <img src="img/canamor_snack.jpg" alt="Snacks Perro">
+          <h3>Bocaditos Multy CanAmor x 200Gr</h3>
+          <p class="precio">$8.200</p>
+          <button class="btn agregar-carrito" data-nombre="Bocaditos Multy CanAmor x 200Gr" data-precio="22800">
+            Añadir al carrito
+          </button>
+        </div>
+
+
+
+      <div class="card">
+          <img src="img/nupec_dentalcare.jpg" alt="Cuidado Dental Perro">
+          <h3>Nupec Perros Cuidado Dental x 180 g</h3>
+          <p class="precio">$36.900</p>
+          <button class="btn agregar-carrito" data-nombre="Dentalife Razas Grandes Rg x 196 Gr" data-precio="36900">
+            Añadir al carrito
+          </button>
+        </div>
+
+   <div class="card">
+          <img src="img/churu_snack_vet_diet_gatos.jpg" alt="Vet diet Gatos">
+          <h3>Churu Snack para gatos - Vet Diet atún y pollo x 50 unidades</h3>
+          <p class="precio">$187.000</p>
+          <button class="btn agregar-carrito" data-nombre="Churu Snack para gatos Vet Diet, atún y pollo x 50 unidades" data-precio="187000">
+            Añadir al carrito
+          </button>
+        </div>
+
+
+
+  <div class="card">
+          <img src="img/dentalife_gatos.jpg" alt="Vet diet Gatos">
+          <h3>Purina Dentalife Gato Chicken Maxipack (5 x 140 g)</h3>
+          <p class="precio">$121.400</p>
+          <button class="btn agregar-carrito" data-nombre="Purina Dentalife Cat Chicken Maxipack (5 x 140 g)" data-precio="121400">
+            Añadir al carrito
+          </button>
+        </div>
+
+
+
+      </section> 
+
+
+</div>
+</main>
+
+
+  <script src="js/app.js"></script>
+
+<div id="notificacion-carrito" class="notificacion"></div>  
+
+ <script src="JS/app.js"></script>
+<div id="notificacion-carrito" class="notificacion"></div>
+</body>
